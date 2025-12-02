@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RizCup Sports and Training - Performance Through Dedication</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for Inter font and custom colors (Navy Blue, Red) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Navy Blue (Primary)
+                        'riz-primary': '#0D1C3D', 
+                        'riz-primary-dark': '#0A1633', // Darker navy for hover states
+                        // Red (Accent)
+                        'riz-accent': '#DC2626', 
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for smooth transitions and modern look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        .section-padding {
+            padding: 4rem 1rem;
+        }
+        @media (min-width: 768px) {
+            .section-padding {
+                padding: 6rem 4rem;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50">
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4 md:justify-start md:space-x-10">
+                <div class="flex justify-start lg:w-0 lg:flex-1">
+                    <a href="#" class="text-2xl font-extrabold text-riz-primary tracking-tight">
+                        RizCup <span class="text-gray-900">Training</span>
+                    </a>
+                </div>
+                <nav class="hidden md:flex space-x-10">
+                    <a href="#services" class="text-base font-medium text-gray-500 hover:text-riz-primary transition duration-150">Services</a>
+                    <a href="#training-hub" class="text-base font-medium text-gray-500 hover:text-riz-primary transition duration-150">Training Hub</a>
+                    <a href="#contact" class="text-base font-medium text-gray-500 hover:text-riz-primary transition duration-150">Contact</a>
+                </nav>
+                <div class="hidden md:flex items-center justify-end md:flex-1 lg:w-0">
+                    <a href="#training-hub" class="ml-8 whitespace-nowrap inline-flex items-center justify-center px-4 py-2 border border-transparent rounded-lg shadow-sm text-base font-medium text-white bg-riz-primary hover:bg-riz-primary-dark transition duration-300">
+                        Start Training
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative overflow-hidden bg-gray-900 section-padding">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8">
+                <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left">
+                    <h1 class="mt-4 text-4xl tracking-tight font-extrabold text-white sm:mt-5 sm:text-6xl lg:mt-6 xl:text-6xl">
+                        <span class="block">Unlock Your Peak</span>
+                        <span class="block text-riz-accent">Athletic Potential.</span>
+                    </h1>
+                    <p class="mt-3 text-base text-gray-300 sm:mt-5 sm:text-xl lg:text-lg xl:text-xl">
+                        RizCup Sports and Training delivers a dynamic, science-based training system designed to maximize performance, agility, and endurance across all sports.
+                    </p>
+                    <div class="mt-8 sm:max-w-lg sm:mx-auto sm:text-center lg:text-left lg:mx-0">
+                        <a href="#training-hub" class="inline-block px-8 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-riz-accent hover:bg-red-700 md:py-4 md:text-lg md:px-10 shadow-xl transition duration-300 transform hover:scale-[1.02]">
+                            Join the Program Today
+                        </a>
+                    </div>
+                </div>
+                <!-- Mock image placeholder for visual appeal -->
+                <div class="mt-12 lg:mt-0 lg:col-span-6 flex justify-center items-center">
+                    <div class="h-64 w-full max-w-md bg-riz-primary bg-opacity-30 rounded-3xl shadow-2xl p-6 flex flex-col justify-end">
+                        <div class="text-white text-xl font-semibold mb-2">Training System Overview</div>
+                        <div class="h-2 bg-riz-accent rounded-full w-4/5 mb-1"></div>
+                        <div class="h-2 bg-white bg-opacity-50 rounded-full w-3/5 mb-1"></div>
+                        <div class="h-2 bg-white bg-opacity-50 rounded-full w-2/5"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Features Section -->
+    <section id="services" class="bg-white section-padding">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl text-center mb-12">
+                Our Signature Training Pillars
+            </h2>
+            <div class="mt-10 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
+                
+                <!-- Feature 1: Agility and Speed -->
+                <div class="pt-6 bg-gray-50 rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6">
+                    <div class="flow-root rounded-lg px-6 pb-8">
+                        <div class="-mt-6">
+                            <div class="inline-flex items-center justify-center p-3 rounded-xl shadow-lg bg-riz-primary text-white">
+                                <!-- Icon: Running Person -->
+                                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8m3-2a6 6 0 11-8-8 6 6 0 018 8z" /></svg>
+                            </div>
+                            <h3 class="mt-8 text-lg font-medium text-gray-900 tracking-tight">Speed & Agility</h3>
+                            <p class="mt-5 text-base text-gray-500">
+                                Specialized drills and bio-mechanic correction to improve reaction time, quickness, and change-of-direction ability.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 2: Strength and Conditioning -->
+                <div class="pt-6 bg-gray-50 rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6">
+                    <div class="flow-root rounded-lg px-6 pb-8">
+                        <div class="-mt-6">
+                            <div class="inline-flex items-center justify-center p-3 rounded-xl shadow-lg bg-riz-primary text-white">
+                                <!-- Icon: Bicep/Muscle -->
+                                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                            </div>
+                            <h3 class="mt-8 text-lg font-medium text-gray-900 tracking-tight">Conditioning</h3>
+                            <p class="mt-5 text-base text-gray-500">
+                                Customized strength programs focused on explosive power, injury prevention, and building sport-specific muscle groups.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 3: Mental Toughness -->
+                <div class="pt-6 bg-gray-50 rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6">
+                    <div class="flow-root rounded-lg px-6 pb-8">
+                        <div class="-mt-6">
+                            <div class="inline-flex items-center justify-center p-3 rounded-xl shadow-lg bg-riz-primary text-white">
+                                <!-- Icon: Brain/Mind -->
+                                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v14m-9 0V9l12 3m-9-3l12-3" /></svg>
+                            </div>
+                            <h3 class="mt-8 text-lg font-medium text-gray-900 tracking-tight">Mental Edge</h3>
+                            <p class="mt-5 text-base text-gray-500">
+                                Techniques for developing focus, managing pressure, and maintaining high performance under competitive stress.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Hub / Action Section (Sign Up, Schedule, Appointment) -->
+    <section id="training-hub" class="bg-gray-800 section-padding">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-extrabold tracking-tight text-white sm:text-4xl text-center mb-4">
+                Your RizCup Training Hub
+            </h2>
+            <p class="text-center text-gray-300 mb-10">
+                Sign up to begin your journey or schedule a dedicated one-on-one consultation.
+            </p>
+
+            <!-- Toggle Buttons -->
+            <div class="flex justify-center space-x-4 mb-8">
+                <button data-tab="signup" class="tab-button px-6 py-3 rounded-xl font-semibold text-white bg-riz-accent shadow-lg transition duration-300">
+                    Sign Up for an Account
+                </button>
+                <button data-tab="appointment" class="tab-button px-6 py-3 rounded-xl font-semibold text-gray-300 bg-gray-700 hover:bg-gray-600 transition duration-300">
+                    Schedule an Appointment
+                </button>
+                <button data-tab="schedule" class="tab-button px-6 py-3 rounded-xl font-semibold text-gray-300 bg-gray-700 hover:bg-gray-600 transition duration-300">
+                    View My Schedule
+                </button>
+            </div>
+
+            <!-- Content Area -->
+            <div id="hub-content" class="bg-white p-8 md:p-12 rounded-2xl shadow-2xl">
+                
+                <!-- Sign Up Form (Default View) -->
+                <div id="signup-tab" class="tab-content">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Create Your Athlete Profile</h3>
+                    <form onsubmit="handleFormSubmit(event, 'Signup');" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                            <input type="text" id="name" name="name" required class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-riz-primary focus:ring-riz-primary p-2.5 border">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                            <input type="email" id="email" name="email" required class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-riz-primary focus:ring-riz-primary p-2.5 border">
+                        </div>
+                        <div>
+                            <label for="password" class="block text-sm font-medium text-gray-700">Password</label>
+                            <input type="password" id="password" name="password" required class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-riz-primary focus:ring-riz-primary p-2.5 border">
+                        </div>
+                        <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-md text-sm font-medium text-white bg-riz-primary hover:bg-riz-primary-dark focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-riz-primary transition duration-300">
+                            Create Account
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Schedule Appointment Form -->
+                <div id="appointment-tab" class="tab-content hidden">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Book a 1-on-1 Consultation</h3>
+                    <form onsubmit="handleFormSubmit(event, 'Appointment');" class="space-y-4">
+                        <div>
+                            <label for="app_name" class="block text-sm font-medium text-gray-700">Your Name</label>
+                            <input type="text" id="app_name" name="app_name" required class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-riz-primary focus:ring-riz-primary p-2.5 border">
+                        </div>
+                        <div>
+                            <label for="app_date" class="block text-sm font-medium text-gray-700">Preferred Date</label>
+                            <input type="date" id="app_date" name="app_date" required class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-riz-primary focus:ring-riz-primary p-2.5 border">
+                        </div>
+                        <div>
+                            <label for="app_service" class="block text-sm font-medium text-gray-700">Training Focus</label>
+                            <select id="app_service" name="app_service" required class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-riz-primary focus:ring-riz-primary p-2.5 border">
+                                <option value="">Select Focus Area</option>
+                                <option value="speed">Speed & Agility Assessment</option>
+                                <option value="strength">Strength & Conditioning Planning</option>
+                                <option value="mental">Mental Toughness Coaching</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-md text-sm font-medium text-white bg-riz-accent hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-riz-accent transition duration-300">
+                            Request Appointment
+                        </button>
+                    </form>
+                </div>
+
+                <!-- View Schedule Placeholder -->
+                <div id="schedule-tab" class="tab-content hidden text-center p-8">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Your Personalized Schedule</h3>
+                    <p class="text-gray-600 mb-6">
+                        This feature requires a logged-in account. Please sign up or log in to view and manage your customized training plan.
+                    </p>
+                    <a href="#training-hub" onclick="showTab('signup')" class="text-riz-primary hover:text-riz-primary-dark font-semibold underline">
+                        Go to Sign Up
+                    </a>
+                </div>
+
+                <!-- Message Box for Confirmations -->
+                <div id="message-box" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50">
+                    <div class="bg-white rounded-xl p-6 w-full max-w-sm shadow-2xl text-center">
+                        <h4 id="message-title" class="text-xl font-bold text-riz-primary mb-3"></h4>
+                        <p id="message-text" class="text-gray-600 mb-4"></p>
+                        <button onclick="document.getElementById('message-box').classList.add('hidden')" class="px-4 py-2 bg-riz-primary text-white rounded-lg hover:bg-riz-primary-dark transition duration-300">
+                            Close
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="bg-riz-primary text-white section-padding pt-12 pb-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 text-riz-accent">RizCup</h3>
+                    <p class="text-gray-400 text-sm">Dedicated to peak athletic performance.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#services" class="text-gray-400 hover:text-riz-accent transition duration-150">Services</a></li>
+                        <li><a href="#training-hub" class="text-gray-400 hover:text-riz-accent transition duration-150">Training Hub</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-riz-accent transition duration-150">Get In Touch</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li>Email: info@rizcup.com</li>
+                        <li>Phone: (555) 123-4567</li>
+                        <li>Address: 123 Athletic Way, Sports City</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <!-- Social Media Icons (Placeholders) -->
+                        <a href="#" class="text-gray-400 hover:text-riz-accent transition duration-150">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M7 10v4h-2v-4h2zm8 0h-2v4h2v-4zm4-7h-14c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-14c0-1.1-.9-2-2-2zm0 16h-14v-14h14v14z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-riz-accent transition duration-150">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M22.25 6.474c-.663.295-1.373.493-2.115.584.764-.457 1.352-1.18 1.624-2.043-.717.425-1.517.734-2.36.901-.676-.714-1.636-1.157-2.704-1.157-2.04 0-3.692 1.652-3.692 3.693 0 .288.032.568.093.837-3.07-.154-5.787-1.624-7.607-3.856-.317.542-.499 1.171-.499 1.84 0 1.282.651 2.41 1.64 3.069-.604-.019-1.171-.186-1.666-.457-.001.015-.001.03-.001.046 0 1.789 1.272 3.28 2.955 3.626-.309.083-.635.127-.973.127-.238 0-.47-.023-.695-.066.468 1.464 1.82 2.535 3.435 2.565-1.261.989-2.85 1.583-4.577 1.583-.298 0-.592-.017-.881-.052 1.63 1.047 3.56 1.657 5.64 1.657 6.766 0 10.476-5.604 10.476-10.478 0-.16-.003-.321-.01-.482.723-.521 1.349-1.176 1.847-1.921z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-600 pt-6">
+                <p class="text-center text-sm text-gray-500">
+                    &copy; 2025 RizCup Sports and Training. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactive Hub Logic -->
+    <script>
+        // Function to show a specific tab content and update button styles
+        function showTab(tabId) {
+            // Hide all tab content
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+            // Deactivate all buttons
+            document.querySelectorAll('.tab-button').forEach(button => {
+                button.classList.remove('bg-riz-accent', 'text-white');
+                button.classList.add('bg-gray-700', 'text-gray-300', 'hover:bg-gray-600');
+            });
+
+            // Show the selected tab content
+            const selectedContent = document.getElementById(tabId + '-tab');
+            if (selectedContent) {
+                selectedContent.classList.remove('hidden');
+            }
+
+            // Activate the corresponding button
+            const selectedButton = document.querySelector(`.tab-button[data-tab="${tabId}"]`);
+            if (selectedButton) {
+                selectedButton.classList.remove('bg-gray-700', 'text-gray-300', 'hover:bg-gray-600');
+                selectedButton.classList.add('bg-riz-accent', 'text-white');
+            }
+        }
+
+        // Handle form submission (displays a mock success message)
+        function handleFormSubmit(event, action) {
+            event.preventDefault(); // Prevent actual form submission/page reload
+
+            const title = action === 'Signup' ? 'Account Created!' : 'Appointment Requested!';
+            const text = action === 'Signup' 
+                ? 'Welcome to the RizCup family! You can now log in to access your personalized dashboard.'
+                : 'Thank you! We have received your request and will contact you within 24 hours to confirm your consultation time.';
+
+            // Display custom message box
+            const messageBox = document.getElementById('message-box');
+            document.getElementById('message-title').textContent = title;
+            document.getElementById('message-text').textContent = text;
+            messageBox.classList.remove('hidden');
+
+            // Optionally reset the form
+            event.target.reset();
+        }
+
+        // Attach listeners to buttons and initialize the first tab
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.tab-button').forEach(button => {
+                button.addEventListener('click', (e) => {
+                    const tabId = e.currentTarget.getAttribute('data-tab');
+                    showTab(tabId);
+                });
+            });
+
+            // Initialize the default tab on load
+            showTab('signup');
+        });
+    </script>
+</body>
+</html>
